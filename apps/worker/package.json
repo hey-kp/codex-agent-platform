@@ -1,0 +1,10 @@
+{
+  "name": "@codex-agent/worker",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "dev": "node src/index.js"
+  }
+}

@@ -1,0 +1,4 @@
+
+> @codex-agent/worker@0.0.1 typecheck /Users/m4/Documents/codex-agent-platform/apps/worker
+> tsc -p tsconfig.json --noEmit
+

@@ -1,0 +1,4 @@
+
+> @codex-agent/event-protocol@0.0.1 typecheck /Users/m4/Documents/codex-agent-platform/packages/event-protocol
+> tsc -p tsconfig.json --noEmit
+

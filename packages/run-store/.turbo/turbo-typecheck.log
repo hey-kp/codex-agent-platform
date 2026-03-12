@@ -1,0 +1,4 @@
+
+> @codex-agent/run-store@0.0.1 typecheck /Users/m4/Documents/codex-agent-platform/packages/run-store
+> tsc -p tsconfig.json --noEmit
+

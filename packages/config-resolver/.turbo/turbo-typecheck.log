@@ -1,0 +1,4 @@
+
+> @codex-agent/config-resolver@0.0.1 typecheck /Users/m4/Documents/codex-agent-platform/packages/config-resolver
+> tsc -p tsconfig.json --noEmit
+

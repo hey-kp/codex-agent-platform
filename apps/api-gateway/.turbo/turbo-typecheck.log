@@ -1,0 +1,4 @@
+
+> @codex-agent/api-gateway@0.0.1 typecheck /Users/m4/Documents/codex-agent-platform/apps/api-gateway
+> tsc -p tsconfig.json --noEmit
+

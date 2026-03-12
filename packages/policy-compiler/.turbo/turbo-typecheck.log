@@ -1,0 +1,4 @@
+
+> @codex-agent/policy-compiler@0.0.1 typecheck /Users/m4/Documents/codex-agent-platform/packages/policy-compiler
+> tsc -p tsconfig.json --noEmit
+

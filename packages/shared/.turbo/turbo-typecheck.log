@@ -1,0 +1,4 @@
+
+> @codex-agent/shared@0.0.1 typecheck /Users/m4/Documents/codex-agent-platform/packages/shared
+> tsc -p tsconfig.json --noEmit
+
